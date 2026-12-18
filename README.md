@@ -48,7 +48,9 @@ O **4TaxScope** foi projetado para ser **100% Portátil**, eliminando entraves d
 
 | Versão | Data | Status | Destaques da Release |
 | :--- | :---: | :---: | :--- |
-| **v1.2.0-hf2** | Set/2026 | 🟢 Homologada (Atual) | Portal de download protegido, auto-update silencioso via Firebase, parâmetros compostos (doc/itens), sistema de abas departamentais, portabilidade de queries da empresa e e-mail SMTP integrado. |
+| **v1.2.0-hf4** | Dez/2026 | 🟢 Homologada (Atual) | Fallback automático de porta na inicialização (8088 -> 8089+), validação de identidade do serviço no health check, proteção contra encerramento de aplicações terceiras e sincronização dinâmica da porta na bandeja/splash. |
+| **v1.2.0-hf3** | Set/2026 | ⚪ Legada | Login e redefinição de senha no cabeçalho, queries cadastrais personalizadas (OBNI), fechamento sincronizado de janelas, download silencioso de scripts SQL e suporte a notação numérica brasileira. |
+| **v1.2.0-hf2** | Set/2026 | ⚪ Legada | Portal de download protegido, auto-update silencioso via Firebase, parâmetros compostos (doc/itens), sistema de abas departamentais, portabilidade de queries da empresa e e-mail SMTP integrado. |
 | **v1.2.0-hf1** | Set/2026 | ⚪ Legada | Sincronização de questionários via Firebase Firestore, filtros avançados e revisão por e-mail. |
 | **v1.1.0** | Ago/2026 | ⚪ Legada | Exportador executivo em PDF e planilhas dinâmicas Excel (.xlsx). |
 | **v1.0.0** | Jul/2026 | ⚪ Legada | Lançamento inicial do motor de dimensionamento fiscal e catálogo SAP. |
